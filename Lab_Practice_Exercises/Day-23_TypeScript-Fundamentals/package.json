@@ -1,0 +1,12 @@
+{
+  "name": "day-23-typescript-fundamentals",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/05_student_array.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.2"
+  }
+}

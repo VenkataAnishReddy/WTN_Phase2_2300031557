@@ -1,0 +1,15 @@
+body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 24px; background: #f8fafc; color: #1e293b; }
+.container { max-width: 960px; margin: 0 auto; }
+.card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+button { background: #2563eb; color: #fff; border: none; border-radius: 6px; padding: 8px 14px; cursor: pointer; margin-right: 8px; }
+button:disabled { background: #94a3b8; cursor: not-allowed; }
+button.secondary { background: #475569; }
+button.danger { background: #dc2626; }
+input, select { padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 6px; margin: 4px 8px 4px 0; }
+.error { color: #dc2626; font-size: 0.88rem; }
+.pass { color: #16a34a; font-weight: 600; }
+.fail { color: #dc2626; font-weight: 600; }
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { border: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
+th { background: #f1f5f9; }
+nav a { margin-right: 16px; color: #2563eb; text-decoration: none; font-weight: 500; }

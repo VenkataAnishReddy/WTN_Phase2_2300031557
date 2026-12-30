@@ -1,0 +1,5 @@
+@import '@angular/material/prebuilt-themes/azure-blue.css';
+html, body { height: 100%; margin: 0; font-family: Roboto, system-ui, sans-serif; }
+.spacer { flex: 1 1 auto; }
+.content { padding: 20px; }
+.full-width { width: 100%; }
